@@ -10,6 +10,7 @@
 [ext_resource type="Script" uid="uid://bogxr70wmuv4r" path="res://time_label.gd" id="8_kqgeo"]
 [ext_resource type="PackedScene" uid="uid://d3gw3w3futfgo" path="res://Carrot.tscn" id="9_bfq0h"]
 [ext_resource type="PackedScene" uid="uid://bxkf3tb773ucd" path="res://trampoline.tscn" id="10_ciau6"]
+[ext_resource type="PackedScene" uid="uid://dkryohjh72g45" path="res://fan_parent.tscn" id="10_y5xwc"]
 [ext_resource type="Texture2D" uid="uid://d0jowxxc5qxcv" path="res://box_closed.png" id="11_5f1gx"]
 [ext_resource type="Texture2D" uid="uid://dcd77i0dnkmho" path="res://rotator.png" id="12_6me3l"]
 [ext_resource type="Texture2D" uid="uid://d270lusqo6t3a" path="res://box_open.png" id="13_p2d0f"]
@@ -251,6 +252,9 @@ horizontal_alignment = 1
 [node name="Carrot" parent="." unique_id=2055753811 instance=ExtResource("9_bfq0h")]
 position = Vector2(531, 271)
 
+[node name="FanParent" parent="." unique_id=647843333 instance=ExtResource("10_y5xwc")]
+position = Vector2(421, 488)
+
 [node name="Carrot2" parent="." unique_id=608814297 instance=ExtResource("9_bfq0h")]
 position = Vector2(807, 349)
 
@@ -409,10 +413,6 @@ scale = Vector2(-1.2171637, -2.4029481)
 position = Vector2(281, 203)
 rotation = -0.051395386
 scale = Vector2(-1.2171637, -2.4029481)
-
-[node name="PaddleParent" parent="." unique_id=647843333 instance=ExtResource("22_q7jqq")]
-position = Vector2(462.00003, 471.00003)
-scale = Vector2(6, 6)
 
 [node name="PaddleParent2" parent="." unique_id=1421369537 instance=ExtResource("22_q7jqq")]
 position = Vector2(875.00006, 408.00003)

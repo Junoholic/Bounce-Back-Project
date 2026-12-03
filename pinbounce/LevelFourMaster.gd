@@ -62,7 +62,7 @@ func _on_win_body_entered(body: Node2D) -> void:
 		$Box/OpenBox.visible = false
 		$Box.visible = false
 		$ClosedBox2.visible = true
-		get_tree().change_scene_to_file("res://WinScreen4.tscn")
+		get_tree().change_scene_to_file("res://WinScreen4-5.tscn")
 	pass # Replace with function body.
 	
 func reset():
