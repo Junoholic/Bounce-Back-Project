@@ -3,6 +3,7 @@ var Bounce = preload("res://lesiakower-coin-collect-retro-8-bit-sound-effect-145
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	add_to_group("ball")
 	pass # Replace with function body.
 
 

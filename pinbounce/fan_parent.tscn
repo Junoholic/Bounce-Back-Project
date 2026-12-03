@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://dkryohjh72g45"]
+
+[ext_resource type="Script" uid="uid://c5dtv6xvqet6c" path="res://Fan.gd" id="1_jeskw"]
+[ext_resource type="Texture2D" uid="uid://8xmfyuuyl5k5" path="res://paddle.png" id="2_n8nxd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_getpj"]
+size = Vector2(31.564323, 12.447902)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y2cqg"]
+size = Vector2(15.3, 40.81356)
+
+[node name="FanParent" type="AnimatableBody2D" unique_id=647843333]
+scale = Vector2(7.375, 7.375)
+script = ExtResource("1_jeskw")
+fanStrength = null
+
+[node name="Fan" type="AnimatableBody2D" parent="." unique_id=992710867]
+position = Vector2(5.3, 0)
+sync_to_physics = false
+
+[node name="Sprite2D" type="Sprite2D" parent="Fan" unique_id=1582189228]
+scale = Vector2(0.165, 0.165)
+texture = ExtResource("2_n8nxd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Fan" unique_id=496678308]
+position = Vector2(0.66610146, 0.2711867)
+scale = Vector2(0.61, 0.61)
+shape = SubResource("RectangleShape2D_getpj")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=352002296]
+position = Vector2(5.3, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=590251087]
+position = Vector2(-0.14745784, -23.186441)
+shape = SubResource("RectangleShape2D_y2cqg")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]
