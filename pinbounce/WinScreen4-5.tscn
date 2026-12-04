@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://dn8hgpf5e6wq3" path="res://victory_anim.png" id="3_6415t"]
 [ext_resource type="FontFile" uid="uid://b5kkw0b81bcqr" path="res://Pixeled.ttf" id="4_5xn5b"]
 [ext_resource type="Script" uid="uid://1ri3neoasec2" path="res://MainMenuVictory.gd" id="5_2vikb"]
-[ext_resource type="Script" uid="uid://dga65m5881fvb" path="res://NextLevel3.gd" id="5_p3730"]
+[ext_resource type="Script" uid="uid://c3i2mjbartg66" path="res://NextLevel4.gd" id="5_p3730"]
 [ext_resource type="Texture2D" uid="uid://dtsc6wicdffhp" path="res://victory_title.png" id="6_ow334"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_y2u78"]

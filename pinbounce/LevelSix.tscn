@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://duqgvnatqvav5"]
 
-[ext_resource type="Script" uid="uid://fn7cceqr7s81" path="res://LevelFourMaster.gd" id="1_wvjp5"]
+[ext_resource type="Script" uid="uid://bqx6ntucwqii6" path="res://LevelSixMaster.gd" id="1_6eyym"]
 [ext_resource type="PackedScene" uid="uid://dghw2wwq3h82d" path="res://wall.tscn" id="2_y5xwc"]
 [ext_resource type="Texture2D" uid="uid://cth23ernp8amn" path="res://tiles/inner_tile.png" id="3_6eyym"]
 [ext_resource type="Texture2D" uid="uid://6fnjhj7yjv2d" path="res://tiles/border_tile.png" id="4_o8p7s"]
@@ -12,6 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://bxkf3tb773ucd" path="res://trampoline.tscn" id="10_ciau6"]
 [ext_resource type="PackedScene" uid="uid://dkryohjh72g45" path="res://fan_parent.tscn" id="10_y5xwc"]
 [ext_resource type="Texture2D" uid="uid://d0jowxxc5qxcv" path="res://box_closed.png" id="11_5f1gx"]
+[ext_resource type="Script" uid="uid://cjcjfryfqefid" path="res://FanLeft.gd" id="11_6eyym"]
 [ext_resource type="Texture2D" uid="uid://dcd77i0dnkmho" path="res://rotator.png" id="12_6me3l"]
 [ext_resource type="Texture2D" uid="uid://d270lusqo6t3a" path="res://box_open.png" id="13_p2d0f"]
 [ext_resource type="Script" uid="uid://bhrt0jjk4n56u" path="res://animatable_body_2d.gd" id="14_w8q34"]
@@ -188,7 +189,7 @@ shadow_offset = Vector2(2, 2)
 size = Vector2(893, 2)
 
 [node name="Level6" type="Node" unique_id=397367065]
-script = ExtResource("1_wvjp5")
+script = ExtResource("1_6eyym")
 
 [node name="Marker2D" type="Marker2D" parent="." unique_id=1469290145]
 
@@ -254,6 +255,12 @@ position = Vector2(531, 271)
 
 [node name="FanParent" parent="." unique_id=647843333 instance=ExtResource("10_y5xwc")]
 position = Vector2(421, 488)
+
+[node name="FanParent2" parent="." unique_id=1496356099 instance=ExtResource("10_y5xwc")]
+position = Vector2(1007, 320.00003)
+rotation = -1.5610815
+script = ExtResource("11_6eyym")
+fanStrength = 1500.0
 
 [node name="Carrot2" parent="." unique_id=608814297 instance=ExtResource("9_bfq0h")]
 position = Vector2(807, 349)
@@ -394,13 +401,18 @@ position = Vector2(218.99998, 403.99997)
 rotation = 0.98186374
 scale = Vector2(-0.7040177, -1.3898854)
 
+[node name="Wall21" parent="." unique_id=1163982625 instance=ExtResource("2_y5xwc")]
+position = Vector2(484.00003, 223.99998)
+rotation = 1.994166
+scale = Vector2(-0.7040177, -1.3898854)
+
 [node name="Wall18" parent="." unique_id=392001031 instance=ExtResource("2_y5xwc")]
 position = Vector2(324.00003, 442)
 rotation = -0.051395386
 scale = Vector2(-1.2171637, -2.4029481)
 
-[node name="Wall20" parent="." unique_id=1011181555 instance=ExtResource("2_y5xwc")]
-position = Vector2(613, 459.99997)
+[node name="Wall20" parent="." unique_id=1496312445 instance=ExtResource("2_y5xwc")]
+position = Vector2(1027, 412.99997)
 rotation = -0.051395386
 scale = Vector2(-1.2171637, -2.4029481)
 
@@ -416,6 +428,10 @@ scale = Vector2(-1.2171637, -2.4029481)
 
 [node name="PaddleParent2" parent="." unique_id=1421369537 instance=ExtResource("22_q7jqq")]
 position = Vector2(875.00006, 408.00003)
+scale = Vector2(6, 6)
+
+[node name="PaddleParent3" parent="." unique_id=446152136 instance=ExtResource("22_q7jqq")]
+position = Vector2(570, 433.00003)
 scale = Vector2(6, 6)
 
 [connection signal="body_entered" from="Box/Win" to="." method="_on_win_body_entered"]

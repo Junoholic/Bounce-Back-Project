@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://ci1thgp6ck8qm"]
 
-[ext_resource type="Script" uid="uid://fn7cceqr7s81" path="res://LevelFourMaster.gd" id="1_v0il1"]
+[ext_resource type="Script" uid="uid://bffia554qpxxp" path="res://LevelFiveMaster.gd" id="1_ajo2h"]
 [ext_resource type="PackedScene" uid="uid://dghw2wwq3h82d" path="res://wall.tscn" id="2_ajo2h"]
 [ext_resource type="Texture2D" uid="uid://cth23ernp8amn" path="res://tiles/inner_tile.png" id="3_vwf8o"]
 [ext_resource type="Texture2D" uid="uid://6fnjhj7yjv2d" path="res://tiles/border_tile.png" id="4_lxth2"]
@@ -188,7 +188,7 @@ shadow_offset = Vector2(2, 2)
 size = Vector2(893, 2)
 
 [node name="Level5" type="Node" unique_id=397367065]
-script = ExtResource("1_v0il1")
+script = ExtResource("1_ajo2h")
 
 [node name="Marker2D" type="Marker2D" parent="." unique_id=1469290145]
 
